@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1259","testing skills page","chromium","2026-12-04","passed","2026-12-04","","testingSkillsPage.spec.ts","",""
+"","11141","weather page test run:0","chromium","2026-12-04","passed","2026-12-04","Test the weather alerts page","weatherAlertPage.spec.ts","",""
+"","1380","philosophy page test","chromium","2026-12-04","passed","2026-12-04","","philosophyPage.spec.ts","",""
+"","2193","home page test run:0","chromium","2026-12-04","passed","2026-12-04","Test the index htm page","homePage.spec.ts","",""
+"","2167","feedback widget test run:0","chromium","2026-12-04","passed","2026-12-04","Test the index htm page","homePage.spec.ts","",""
